@@ -5,7 +5,6 @@ external_form_domains:
 uid_field:
   type: string
   default: "member_uid"
-  description: "Discourse custom field name containing the member UID"
 theme_param_name:
   type: string
   default: "theme"
