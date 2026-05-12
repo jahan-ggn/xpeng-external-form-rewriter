@@ -1,2 +1,14 @@
-example_setting:
-  default: true
+external_form_domains:
+  type: list
+  list_type: simple
+  default: ""
+uid_field:
+  type: string
+  default: "member_uid"
+  description: "Discourse custom field name containing the member UID"
+theme_param_name:
+  type: string
+  default: "theme"
+uid_param_name:
+  type: string
+  default: "uid"
